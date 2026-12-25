@@ -1,6 +1,6 @@
 # JollyBee Rating
 
-Updated 2026-12-24 23:02 UTC · 3 contests · 29 rated users
+Updated 2026-12-25 23:01 UTC · 3 contests · 29 rated users
 
 | # | User | Rating | Contests | Best perf | Last change |
 |--:|:-----|-------:|---------:|----------:|------------:|
